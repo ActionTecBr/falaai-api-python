@@ -1,6 +1,6 @@
 # sdks/python/examples - exemplos python (canonicos)
 
-@version 1.4.0 | criado: 15/10/2026 18:44 | atualizado: 18/10/2026 11:17
+@version 1.4.0 | criado: 15/10/2026 18:44 | atualizado: 01/12/2026 01:37
 
 ## O que e
 Os 7 exemplos python (.py) - 4 endpoints + 3 variantes do WhatsApp - EXPORTADOS DA LANDING PAGE (fonte unica
@@ -31,20 +31,20 @@ _generate_python_examples.mjs (prefixo _ = ferramenta, nao exemplo)
 ## Relatorio da ultima execucao
 | Data | Modo | Resultado |
 |------|------|-----------|
-| 18/10/2026 11:17 | exportacao | OK - 7 exemplos python exportados da landing. |
+| 01/12/2026 01:37 | exportacao | OK - 7 exemplos python exportados da landing. |
 
 | Arquivo | Endpoint | Status | Gerado em |
 |---------|----------|--------|-----------|
-| health.py | GET  /v1/health | exportado (406 chars) | 18/10/2026 11:17 |
-| transcribe.py | POST /v1/audio/transcriptions | exportado (823 chars) | 18/10/2026 11:17 |
-| diagnose.py | POST /v1/analyze/diagnostic | exportado (5002 chars) | 18/10/2026 11:17 |
-| audit.py | POST /v1/analyze/riskAudit | exportado (3784 chars) | 18/10/2026 11:17 |
-| whatsapp_preview.py | whatsapp.py | exportado (1085 chars) | 18/10/2026 11:17 |
-| whatsapp_periodo.py | whatsapp.py | exportado (1104 chars) | 18/10/2026 11:17 |
-| whatsapp_janelas.py | whatsapp.py | exportado (1186 chars) | 18/10/2026 11:17 |
+| health.py | GET  /v1/health | exportado (406 chars) | 01/12/2026 01:37 |
+| transcribe.py | POST /v1/audio/transcriptions | exportado (823 chars) | 01/12/2026 01:37 |
+| diagnose.py | POST /v1/analyze/diagnostic | exportado (5002 chars) | 01/12/2026 01:37 |
+| audit.py | POST /v1/analyze/riskAudit | exportado (3784 chars) | 01/12/2026 01:37 |
+| whatsapp_preview.py | whatsapp.py | exportado (1085 chars) | 01/12/2026 01:37 |
+| whatsapp_periodo.py | whatsapp.py | exportado (1104 chars) | 01/12/2026 01:37 |
+| whatsapp_janelas.py | whatsapp.py | exportado (1186 chars) | 01/12/2026 01:37 |
 
 ## Datas
 - Criacao:     15/10/2026 18:44
-- Atualizacao: 18/10/2026 11:17
+- Atualizacao: 01/12/2026 01:37
 
 Gerado automaticamente por _generate_python_examples.mjs - NAO edite a mao.

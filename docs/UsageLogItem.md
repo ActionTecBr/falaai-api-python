@@ -7,7 +7,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **id** | **str** | Usage log entry id | 
 **endpoint** | **str** | Endpoint called | 
-**credits_cost** | **int** | Credits consumed | 
+**credits_cost** | **float** | Credits consumed | 
 **status** | **str** | Result status | 
 **errors_count** | **int** | Errors count | 
 **created_at** | **str** | ISO 8601 timestamp | 
